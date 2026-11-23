@@ -1,742 +1,5 @@
 [
   {
-    "name": "Elements Cave: Alviker + DAVID MENA + Pulpix + Leofix",
-    "date": "2026-11-18T00:00:00.000",
-    "start_time": "2026-11-18T23:59:00.000",
-    "end_time": "2026-11-19T05:00:00.000",
-    "artists": "Alviker, DAVID MENA, Pulpix, Leofix",
-    "venue": "Sala El Sol",
-    "url": "/events/2585246",
-    "attending": "46",
-    "image": ""
-  },
-  {
-    "name": "SOMØX invites SYNTH",
-    "date": "2026-11-18T00:00:00.000",
-    "start_time": "2026-11-18T21:00:00.000",
-    "end_time": "2026-11-18T23:30:00.000",
-    "artists": "Xcire, Andrés Ov",
-    "venue": "Sala Siroco",
-    "url": "/events/2581355",
-    "attending": "39",
-    "image": ""
-  },
-  {
-    "name": "D-Leria & SERNA at ANFANG",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:59:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "D-Leria, SERNA, NETN",
-    "venue": "Cadavra",
-    "url": "/events/2568774",
-    "attending": "97",
-    "image": ""
-  },
-  {
-    "name": "HYBRID: SBTM (HARDGROOVE)",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:00:00.000",
-    "end_time": "2026-11-20T05:00:00.000",
-    "artists": "RODS (ES)",
-    "venue": "Sala Independance Club",
-    "url": "/events/2564494",
-    "attending": "36",
-    "image": ""
-  },
-  {
-    "name": "WHO IS IN DA HOUSE: Maria Arias, The Riggies",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:59:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "Maria Arias",
-    "venue": "EL SÓTANO",
-    "url": "/events/2553545",
-    "attending": "19",
-    "image": ""
-  },
-  {
-    "name": "Kara Okay / Gerardo Niva",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:59:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "Kara Okay, Gerardo Niva",
-    "venue": "Sala Cocó",
-    "url": "/events/2564843",
-    "attending": "4",
-    "image": ""
-  },
-  {
-    "name": "NO NAME",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:59:00.000",
-    "end_time": "2026-11-20T06:00:00.000",
-    "artists": "",
-    "venue": "Lula Club",
-    "url": "/events/2545104",
-    "attending": "2",
-    "image": ""
-  },
-  {
-    "name": "NITRO: EARGASM GOD + LUZZY + Tasuik B2B Køni + ZENEA B2B Møstroh",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:00:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "EARGASM GOD, Tasuik, Køni, Møstroh",
-    "venue": "The Bassement",
-    "url": "/events/2574517",
-    "attending": "734",
-    "image": ""
-  },
-  {
-    "name": "Areté × BARCO",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T22:00:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "Tucu (Tucu)",
-    "venue": "Barco Sound House",
-    "url": "/events/2580969",
-    "attending": "3",
-    "image": ""
-  },
-  {
-    "name": "Antidoto Club: FS Green",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:59:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "FS Green",
-    "venue": "Club Magno",
-    "url": "/events/2527162",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "I.S.U.I.L.P Tour 26",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T19:30:00.000",
-    "end_time": "2026-11-19T22:00:00.000",
-    "artists": "Kabeaushé",
-    "venue": "Café Berlín",
-    "url": "/events/2493076",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Subcero x Yuki's",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:00:00.000",
-    "end_time": "2026-11-20T04:00:00.000",
-    "artists": "",
-    "venue": "Subcero Club",
-    "url": "/events/2574808",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Soundbaths con Cabin Luv Affair y CINCOCEROSEIS",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:00:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "Cabin Luv Affair, CINCOCEROSEIS",
-    "venue": "Club Malasaña",
-    "url": "/events/2576143",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Spook feat. In Furcht + Lucia Gea + Undergarden",
-    "date": "2026-11-19T00:00:00.000",
-    "start_time": "2026-11-19T23:00:00.000",
-    "end_time": "2026-11-20T05:30:00.000",
-    "artists": "In Furcht, Lucía Gea, Undergarden",
-    "venue": "Core",
-    "url": "/events/2576210",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "Matthew Herbert (DJ) + Dj F ",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Matthew Herbert, DJ F (ES)",
-    "venue": "Sala Villanos",
-    "url": "/events/2472184",
-    "attending": "238",
-    "image": ""
-  },
-  {
-    "name": "Fernweh Vol 32",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T08:00:00.000",
-    "artists": "MarcelDune, Angelinanyulí",
-    "venue": "TBA - LFO",
-    "url": "/events/2567631",
-    "attending": "126",
-    "image": ""
-  },
-  {
-    "name": "ONGOING presents Elli Acula, Felicie, Luxi Villar & Anna Jevills",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Elli Acula, Félicie, Luxi Villar, Anna Jevills",
-    "venue": "The Bassement",
-    "url": "/events/2559907",
-    "attending": "74",
-    "image": ""
-  },
-  {
-    "name": "Heb Sed ",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T09:00:00.000",
-    "artists": "Fiama Molina, DIAEN, Marotö, Fgdj, KRSDJ, Syback",
-    "venue": "TBA - Secret Location",
-    "url": "/events/2555614",
-    "attending": "65",
-    "image": ""
-  },
-  {
-    "name": "Svaneborg Kardyb en microdosis - Café Berlín, Madrid",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T22:00:00.000",
-    "end_time": "2026-11-20T23:59:00.000",
-    "artists": "",
-    "venue": "Café Berlín",
-    "url": "/events/2459704",
-    "attending": "55",
-    "image": ""
-  },
-  {
-    "name": "Imox x Casa Pangea I Specka Club",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Imox, Cilla (AU), Luci B, Os Irmãos",
-    "venue": "Specka",
-    "url": "/events/2566837",
-    "attending": "29",
-    "image": ""
-  },
-  {
-    "name": "28ZERØ X RAVIA - 6° EDICIÓN",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "",
-    "venue": "Hangar48 Club",
-    "url": "/events/2566298",
-    "attending": "26",
-    "image": ""
-  },
-  {
-    "name": "WHEREVER: Yins, Hadex, Milu, Karina Marber, Saett",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Yins, Hadex (2), Milu",
-    "venue": "EL SÓTANO",
-    "url": "/events/2566869",
-    "attending": "22",
-    "image": ""
-  },
-  {
-    "name": "TROOPERS x MAGIE NOIRE",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Gab Jr., Luca Ruiz, Thomas Schmitt, MARYO, Lisandro Mustapic, Mar Bravo, Sazky",
-    "venue": "Cadavra",
-    "url": "/events/2556780",
-    "attending": "16",
-    "image": ""
-  },
-  {
-    "name": "Wade x FITZ",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T00:00:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Wade",
-    "venue": "Fitz Club",
-    "url": "/events/2567577",
-    "attending": "12",
-    "image": ""
-  },
-  {
-    "name": "COLLIDE",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "",
-    "venue": "Lula Club",
-    "url": "/events/2554456",
-    "attending": "6",
-    "image": ""
-  },
-  {
-    "name": "SKIN ALPHA: DOFS + FRAN TOMAS + MARCOZERQUE",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "",
-    "venue": "Skin Club",
-    "url": "/events/2575055",
-    "attending": "2",
-    "image": ""
-  },
-  {
-    "name": "DEEPER'S CLUB · RENTRÉE",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T10:00:00.000",
-    "artists": "Albano Bastonero, Vico Deep, Unai García",
-    "venue": "X Private Club",
-    "url": "/events/2575224",
-    "attending": "25",
-    "image": ""
-  },
-  {
-    "name": "complot.techno",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T08:00:00.000",
-    "artists": "Ania Bruster, CVRLXS CA, Arlase",
-    "venue": "Lasociaciøn",
-    "url": "/events/2565995",
-    "attending": "13",
-    "image": ""
-  },
-  {
-    "name": "EKHO / Rene Wise",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:00:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Rene Wise, Nuke, CESAR ALMENA",
-    "venue": "ART Madrid Club",
-    "url": "/events/2579109",
-    "attending": "7",
-    "image": ""
-  },
-  {
-    "name": "Tatemado x Garzzza&DJon",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:00:00.000",
-    "end_time": "2026-11-21T01:30:00.000",
-    "artists": "Garzzza",
-    "venue": "Tatemado",
-    "url": "/events/2577358",
-    "attending": "5",
-    "image": ""
-  },
-  {
-    "name": "MINUSA CLUB: ELEMNT/HAIM/orphei",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:00:00.000",
-    "end_time": "2026-11-21T03:00:00.000",
-    "artists": "orphei",
-    "venue": "Minusa Music Club",
-    "url": "/events/2559283",
-    "attending": "3",
-    "image": ""
-  },
-  {
-    "name": "Aleron Club MADRID",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Fenrick, WILDERÍCH, Atrâm, Quka",
-    "venue": "Sala Independance Club",
-    "url": "/events/2584918",
-    "attending": "3",
-    "image": ""
-  },
-  {
-    "name": "Subcero x Wololo Sound",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:00:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "CORTEZZ (SP), freedomB, GAB (ES)",
-    "venue": "Subcero Club",
-    "url": "/events/2574812",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "Kerri Nights",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:00:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "EDGAR KERRI",
-    "venue": "Club Malasaña",
-    "url": "/events/2576145",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Juguete b2b Willow all night long",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:00:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Juguete",
-    "venue": "Core",
-    "url": "/events/2576179",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "ARTERIA Club",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Monsieur Blaya, James Zi",
-    "venue": "Yasta Club",
-    "url": "/events/2576503",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Promised Wax invites Herr Krank",
-    "date": "2026-11-20T00:00:00.000",
-    "start_time": "2026-11-20T23:59:00.000",
-    "end_time": "2026-11-21T06:00:00.000",
-    "artists": "Herr Krank, Paki, Palimpseste, crespox",
-    "venue": "Goya Social Club",
-    "url": "/events/2578098",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Teletech MADRID",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T15:00:00.000",
-    "end_time": "2026-11-22T01:00:00.000",
-    "artists": "Alba Franch, Azyr, blk., ines isla, TOXIMAMI, Trym",
-    "venue": "The Garage",
-    "url": "/events/2425788",
-    "attending": "1522",
-    "image": ""
-  },
-  {
-    "name": "GEGEN X SKIN",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Buday, Cristian Marras, Mar/us, Ezekiel",
-    "venue": "Skin Club",
-    "url": "/events/2524527",
-    "attending": "81",
-    "image": ""
-  },
-  {
-    "name": "Glossy Mistakes with Lena Willikens & Vladimir Ivkovic (all night long)",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Lena Willikens, Vladimir Ivkovic",
-    "venue": "Cadavra",
-    "url": "/events/2442020",
-    "attending": "75",
-    "image": ""
-  },
-  {
-    "name": "Eichenbaum - Primera vez en Madrid - JODITA Progressive",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Eichenbaum, Jara, Nahuel Farina, Nico Spina",
-    "venue": "Hangar48 Club",
-    "url": "/events/2576755",
-    "attending": "70",
-    "image": ""
-  },
-  {
-    "name": "BAKALAO: Alberto Tapia, Ingelmo, Monty",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Monty",
-    "venue": "EL SÓTANO",
-    "url": "/events/2564454",
-    "attending": "30",
-    "image": ""
-  },
-  {
-    "name": "LOVEFOXY / Gerardo Niva / DJ SWISHERMAN",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "LOVEFOXY, Gerardo Niva, DJ SWISHERMAN",
-    "venue": "Sala Cocó",
-    "url": "/events/2564846",
-    "attending": "20",
-    "image": ""
-  },
-  {
-    "name": "ROOTS",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Foie Gras, Martin Balladares",
-    "venue": "Lula Club",
-    "url": "/events/2554449",
-    "attending": "19",
-    "image": ""
-  },
-  {
-    "name": "50 AÑOS - BASSDRUM I Operation Room",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "VNSTY",
-    "venue": "Specka",
-    "url": "/events/2570221",
-    "attending": "12",
-    "image": ""
-  },
-  {
-    "name": "Quinoa Experience with KATIA, Perro Jimbo & Chris Gorrie",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "KATIA, Perro Jimbo, Chris Gorrie",
-    "venue": "High Club Room",
-    "url": "/events/2581574",
-    "attending": "4",
-    "image": ""
-  },
-  {
-    "name": "Mantra Club - Specka Club (Tardes)",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T18:00:00.000",
-    "end_time": "2026-11-21T23:00:00.000",
-    "artists": "",
-    "venue": "Specka",
-    "url": "/events/2565765",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "Tortilla w/ frankydrama + zizi k",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T18:30:00.000",
-    "end_time": "2026-11-21T23:30:00.000",
-    "artists": "frankydrama, zizi k",
-    "venue": "High Club Room",
-    "url": "/events/2568940",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "TRAMA with Robert Leiner",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T15:00:00.000",
-    "artists": "Robert Leiner, Babu, Betamax_, FERRI, Mou, Pablo Ruizgalan, Victor Reyes",
-    "venue": "Lasociaciøn",
-    "url": "/events/2537935",
-    "attending": "97",
-    "image": ""
-  },
-  {
-    "name": "Sequence Chapter.002",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T10:00:00.000",
-    "artists": "Raul Parra, Hector MAD, Elisa Bee, Mr Coalman, RUBEN CARTER, Tony Baltimore",
-    "venue": "TBA - Madrid",
-    "url": "/events/2562613",
-    "attending": "59",
-    "image": ""
-  },
-  {
-    "name": "Proper Balance, AliA & Friends",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T10:00:00.000",
-    "artists": "AliA, Javi Lier, Pépe, Baldman, stebu, essi, No Fame",
-    "venue": "TBA -  LFO",
-    "url": "/events/2562212",
-    "attending": "38",
-    "image": ""
-  },
-  {
-    "name": "SUBCERO CLUB x Femnoise",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:00:00.000",
-    "end_time": "2026-11-22T05:00:00.000",
-    "artists": "Andrea Zarco, Djen, Mraj Nite",
-    "venue": "Subcero Club",
-    "url": "/events/2574816",
-    "attending": "15",
-    "image": ""
-  },
-  {
-    "name": "150 with Dimitri Vegas in Fabrik",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T22:00:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "",
-    "venue": "Fabrik",
-    "url": "/events/2540570",
-    "attending": "14",
-    "image": ""
-  },
-  {
-    "name": "Blackworks Skryption All Night Long",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Skryption, Dexphase",
-    "venue": "La Riviera",
-    "url": "/events/2562104",
-    "attending": "11",
-    "image": ""
-  },
-  {
-    "name": "Symbole: Greenhouse Special X Edition [code only]",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T12:00:00.000",
-    "end_time": "2026-11-22T08:00:00.000",
-    "artists": "Annyrock, Emi Koto, Mod.1, Na Nich, NDSTPS, cris sinaka, Promising/Youngster, Zagal",
-    "venue": "TBA - El Invernadero",
-    "url": "/events/2574748",
-    "attending": "11",
-    "image": ""
-  },
-  {
-    "name": "Festival Real No Real - DAY 3",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T19:00:00.000",
-    "end_time": "2026-11-22T22:00:00.000",
-    "artists": "",
-    "venue": "Acme Estudio",
-    "url": "/events/2564852",
-    "attending": "2",
-    "image": ""
-  },
-  {
-    "name": "Club del Sonido con ALOT y Yung Prado",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:00:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "ALOT, Yung Prado",
-    "venue": "Core",
-    "url": "/events/2576191",
-    "attending": "2",
-    "image": ""
-  },
-  {
-    "name": "「lotura」presenta Blood of Aza + Cerescente + Klau + Ruidoso Paisaje takeover",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Blood of Aza, Cerescente, KLAU (6), Muriel, Gael (2)",
-    "venue": "Sala Siroco",
-    "url": "/events/2503885",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "SALVAJE 3 ANIVERSARIO EN GROOVE",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T17:00:00.000",
-    "end_time": "2026-11-22T01:00:00.000",
-    "artists": "Yves Deruyter",
-    "venue": "Sala Groove",
-    "url": "/events/2542678",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "Villa Pantani con Valium, LOVEANG3L y Marcelo Pantani",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:00:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "Valium, Marcelo Pantani",
-    "venue": "Club Malasaña",
-    "url": "/events/2576147",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "FIESTA! reggaeton, pop y hits",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T23:59:00.000",
-    "end_time": "2026-11-22T06:00:00.000",
-    "artists": "",
-    "venue": "Sala Villanos",
-    "url": "/events/2584777",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "SUNDAY SERVICE",
-    "date": "2026-11-22T00:00:00.000",
-    "start_time": "2026-11-22T17:00:00.000",
-    "end_time": "2026-11-22T22:00:00.000",
-    "artists": "El cuerpo del Disco",
-    "venue": "Nubel",
-    "url": "/events/2581808",
-    "attending": "72",
-    "image": ""
-  },
-  {
-    "name": "MESTIZA presents SACRO",
-    "date": "2026-11-22T00:00:00.000",
-    "start_time": "2026-11-22T16:00:00.000",
-    "end_time": "2026-11-22T23:30:00.000",
-    "artists": "MËSTIZA",
-    "venue": "The Garage",
-    "url": "/events/2542726",
-    "attending": "65",
-    "image": ""
-  },
-  {
-    "name": "BOSSA TARDEO: Grau, Héctor Pericet, Kily Ruiz, NAAT",
-    "date": "2026-11-22T00:00:00.000",
-    "start_time": "2026-11-22T18:00:00.000",
-    "end_time": "2026-11-22T23:59:00.000",
-    "artists": "Grau, Héctor Pericet, Kily Ruiz",
-    "venue": "EL SÓTANO",
-    "url": "/events/2554298",
-    "attending": "21",
-    "image": ""
-  },
-  {
-    "name": "RIOT CLUB: ARZADOUS, Arok Shiva, DAVID MENA",
-    "date": "2026-11-22T00:00:00.000",
-    "start_time": "2026-11-22T23:59:00.000",
-    "end_time": "2026-11-23T05:30:00.000",
-    "artists": "Arok Shiva, DAVID MENA",
-    "venue": "EL SÓTANO",
-    "url": "/events/2553240",
-    "attending": "12",
-    "image": ""
-  },
-  {
-    "name": "SKIN MISA: Kamboya + Reitze + Sarcophago",
-    "date": "2026-11-22T00:00:00.000",
-    "start_time": "2026-11-22T23:00:00.000",
-    "end_time": "2026-11-23T05:30:00.000",
-    "artists": "Kamboya, Reitze, Sarcophago",
-    "venue": "Skin Club",
-    "url": "/events/2577542",
-    "attending": "0",
-    "image": ""
-  },
-  {
-    "name": "Festival Real No Real - DAY 3",
-    "date": "2026-11-21T00:00:00.000",
-    "start_time": "2026-11-21T19:00:00.000",
-    "end_time": "2026-11-22T22:00:00.000",
-    "artists": "",
-    "venue": "Acme Estudio",
-    "url": "/events/2564852",
-    "attending": "2",
-    "image": ""
-  },
-  {
     "name": "COBRAH",
     "date": "2026-11-25T00:00:00.000",
     "start_time": "2026-11-25T20:00:00.000",
@@ -744,29 +7,40 @@
     "artists": "COBRAH",
     "venue": "But",
     "url": "/events/2481558",
-    "attending": "82",
+    "attending": "101",
     "image": ""
   },
   {
-    "name": "Elements Cave",
+    "name": "Elements Cave: BÜHØ + PSYCHOTRØN + VILLALBA",
     "date": "2026-11-25T00:00:00.000",
     "start_time": "2026-11-25T23:59:00.000",
     "end_time": "2026-11-26T05:00:00.000",
     "artists": "",
     "venue": "Sala El Sol",
     "url": "/events/2585328",
-    "attending": "1",
+    "attending": "40",
     "image": ""
   },
   {
-    "name": "Dr. Smoke I Distrito 91 at Specka",
+    "name": "Mel 4Ever",
+    "date": "2026-11-25T00:00:00.000",
+    "start_time": "2026-11-25T21:00:00.000",
+    "end_time": "2026-11-26T01:00:00.000",
+    "artists": "",
+    "venue": "Sala Siroco",
+    "url": "/events/2590083",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "Dr. Smoke I Distrito 91 at Specka SOLD OUT SOLO ENTRADAS EN PUERTA",
     "date": "2026-11-26T00:00:00.000",
     "start_time": "2026-11-26T23:59:00.000",
     "end_time": "2026-11-27T06:00:00.000",
     "artists": "",
     "venue": "Specka",
     "url": "/events/2575899",
-    "attending": "144",
+    "attending": "153",
     "image": ""
   },
   {
@@ -777,18 +51,7 @@
     "artists": "Niotech, M.I.XX.I",
     "venue": "Sala Independance Club",
     "url": "/events/2564491",
-    "attending": "36",
-    "image": ""
-  },
-  {
-    "name": "128 BPM: Herrera, Adri Cassy, Danz Collective, Alzuru, Manrii",
-    "date": "2026-11-26T00:00:00.000",
-    "start_time": "2026-11-26T23:59:00.000",
-    "end_time": "2026-11-27T05:30:00.000",
-    "artists": "Herrera (ES)",
-    "venue": "EL SÓTANO",
-    "url": "/events/2560280",
-    "attending": "23",
+    "attending": "96",
     "image": ""
   },
   {
@@ -799,7 +62,18 @@
     "artists": "Scuba, Jakka",
     "venue": "Cadavra",
     "url": "/events/2568775",
-    "attending": "23",
+    "attending": "65",
+    "image": ""
+  },
+  {
+    "name": "128 BPM: Herrera, Adri Cassy, Danz Collective, Alzuru, Manrii",
+    "date": "2026-11-26T00:00:00.000",
+    "start_time": "2026-11-26T23:59:00.000",
+    "end_time": "2026-11-27T05:30:00.000",
+    "artists": "Herrera (ES)",
+    "venue": "EL SÓTANO",
+    "url": "/events/2560280",
+    "attending": "45",
     "image": ""
   },
   {
@@ -810,7 +84,7 @@
     "artists": "",
     "venue": "Sala Siroco",
     "url": "/events/2499035",
-    "attending": "20",
+    "attending": "31",
     "image": ""
   },
   {
@@ -819,9 +93,9 @@
     "start_time": "2026-11-26T23:59:00.000",
     "end_time": "2026-11-27T05:30:00.000",
     "artists": "Locklead, Gerardo Niva, DJ SWISHERMAN, doccudder",
-    "venue": "Sala Cocó",
+    "venue": "Mondo",
     "url": "/events/2564848",
-    "attending": "10",
+    "attending": "28",
     "image": ""
   },
   {
@@ -836,14 +110,25 @@
     "image": ""
   },
   {
+    "name": "Danze Afrika Club",
+    "date": "2026-11-26T00:00:00.000",
+    "start_time": "2026-11-26T23:59:00.000",
+    "end_time": "2026-11-27T05:30:00.000",
+    "artists": "DJ MBA, DJ Mois",
+    "venue": "berlinClub",
+    "url": "/events/2587048",
+    "attending": "0",
+    "image": ""
+  },
+  {
     "name": "Antidoto Club: DJ Seinfeld + Vagabund",
     "date": "2026-11-26T00:00:00.000",
     "start_time": "2026-11-26T23:59:00.000",
     "end_time": "2026-11-27T05:30:00.000",
-    "artists": "DJ Seinfeld, Vagabund, Yosef (ES)",
+    "artists": "DJ Seinfeld, Vagabund, Dani BM, Yosef (ES)",
     "venue": "Club Magno",
     "url": "/events/2527173",
-    "attending": "19",
+    "attending": "23",
     "image": ""
   },
   {
@@ -854,7 +139,18 @@
     "artists": "Fernanda Martins, Gaston Zani, Per Pleks",
     "venue": "The Bassement",
     "url": "/events/2581917",
-    "attending": "7",
+    "attending": "13",
+    "image": ""
+  },
+  {
+    "name": "Spook presents: WOLOLO SHOWCASE",
+    "date": "2026-11-26T00:00:00.000",
+    "start_time": "2026-11-26T23:00:00.000",
+    "end_time": "2026-11-27T05:30:00.000",
+    "artists": "",
+    "venue": "Core",
+    "url": "/events/2576213",
+    "attending": "2",
     "image": ""
   },
   {
@@ -865,6 +161,17 @@
     "artists": "OLI BEDIA, Puro Dramma",
     "venue": "Subcero Club",
     "url": "/events/2574829",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "PANDORA",
+    "date": "2026-11-26T00:00:00.000",
+    "start_time": "2026-11-26T23:59:00.000",
+    "end_time": "2026-11-27T05:30:00.000",
+    "artists": "DLOU",
+    "venue": "Goya Social Club",
+    "url": "/events/2584747",
     "attending": "1",
     "image": ""
   },
@@ -880,24 +187,24 @@
     "image": ""
   },
   {
-    "name": "Spook presents: WOLOLO SHOWCASE",
+    "name": "Jazz Club by 55b",
     "date": "2026-11-26T00:00:00.000",
-    "start_time": "2026-11-26T23:00:00.000",
+    "start_time": "2026-11-26T22:30:00.000",
     "end_time": "2026-11-27T05:30:00.000",
     "artists": "",
-    "venue": "Core",
-    "url": "/events/2576213",
+    "venue": "El Internacional",
+    "url": "/events/2588680",
     "attending": "0",
     "image": ""
   },
   {
-    "name": "PANDORA",
+    "name": "The Flat: Francesco Collesei",
     "date": "2026-11-26T00:00:00.000",
-    "start_time": "2026-11-26T23:59:00.000",
-    "end_time": "2026-11-27T05:30:00.000",
-    "artists": "DLOU",
-    "venue": "Goya Social Club",
-    "url": "/events/2584747",
+    "start_time": "2026-11-26T22:00:00.000",
+    "end_time": "2026-11-27T02:00:00.000",
+    "artists": "Francesco Collesei",
+    "venue": "Flat HiFi Bar",
+    "url": "/events/2589441",
     "attending": "0",
     "image": ""
   },
@@ -909,18 +216,7 @@
     "artists": "Kirollus",
     "venue": "Lula Club",
     "url": "/events/2518472",
-    "attending": "172",
-    "image": ""
-  },
-  {
-    "name": "Romare (Live) + Mari.te",
-    "date": "2026-11-27T00:00:00.000",
-    "start_time": "2026-11-27T23:00:00.000",
-    "end_time": "2026-11-28T06:00:00.000",
-    "artists": "Romare, Mari.te",
-    "venue": "Sala Villanos",
-    "url": "/events/2472186",
-    "attending": "106",
+    "attending": "232",
     "image": ""
   },
   {
@@ -931,7 +227,18 @@
     "artists": "Francesco Del Garda, Unai Trotti",
     "venue": "The Bassement",
     "url": "/events/2551348",
-    "attending": "89",
+    "attending": "136",
+    "image": ""
+  },
+  {
+    "name": "Romare (Live)  Mari.te  Mazo DJs  ",
+    "date": "2026-11-27T00:00:00.000",
+    "start_time": "2026-11-27T23:00:00.000",
+    "end_time": "2026-11-28T06:00:00.000",
+    "artists": "Romare, Mari.te",
+    "venue": "Sala Villanos",
+    "url": "/events/2472186",
+    "attending": "127",
     "image": ""
   },
   {
@@ -942,7 +249,7 @@
     "artists": "upsammy, Severja, Silvia Torres",
     "venue": "TBA",
     "url": "/events/2562385",
-    "attending": "41",
+    "attending": "71",
     "image": ""
   },
   {
@@ -950,10 +257,10 @@
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T06:00:00.000",
-    "artists": "Carl Finlow, Random Factor, Innuendo, Cesc (ES), Pohl, Victor Reyes, Abdulla A., Avo (ES)",
+    "artists": "Carl Finlow, Random Factor, Innuendo, Cesc (ES), Pohl, Victor Reyes, Abdulla A., Javier Moreno",
     "venue": "Cadavra",
     "url": "/events/2502696",
-    "attending": "41",
+    "attending": "52",
     "image": ""
   },
   {
@@ -961,21 +268,21 @@
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T06:00:00.000",
-    "artists": "Elesbaan, Perk, R1TON, Súper Pä",
+    "artists": "Elesbaan, Perk, R1TON, Súper Pä, ARTIMANYA",
     "venue": "EL SÓTANO",
     "url": "/events/2561306",
-    "attending": "26",
+    "attending": "43",
     "image": ""
   },
   {
-    "name": "Kommune #27",
+    "name": "Kommune - Fall edition ",
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T23:59:00.000",
     "artists": "afumedecaroz0, findPeaks, WO KEM",
     "venue": "Hangar48 Club",
     "url": "/events/2529306",
-    "attending": "11",
+    "attending": "20",
     "image": ""
   },
   {
@@ -986,18 +293,29 @@
     "artists": "Roldan, Tief (1)",
     "venue": "Specka",
     "url": "/events/2580934",
+    "attending": "6",
+    "image": ""
+  },
+  {
+    "name": "SKIN ALPHA: Alejandro Gata + Tom Chiesa + KLEYVER",
+    "date": "2026-11-27T00:00:00.000",
+    "start_time": "2026-11-27T23:59:00.000",
+    "end_time": "2026-11-28T06:00:00.000",
+    "artists": "Alejandro Gata",
+    "venue": "Skin Club",
+    "url": "/events/2575057",
     "attending": "4",
     "image": ""
   },
   {
-    "name": "SKIN ALPHA: Alejandro Gata + Theia Daja + KLEYVER",
+    "name": "La Descarguita · DJ Mois & Karly Golden",
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T06:00:00.000",
-    "artists": "Alejandro Gata, Theia Daja",
-    "venue": "Skin Club",
-    "url": "/events/2575057",
-    "attending": "2",
+    "artists": "DJ Mois",
+    "venue": "berlinClub",
+    "url": "/events/2587036",
+    "attending": "0",
     "image": ""
   },
   {
@@ -1008,7 +326,7 @@
     "artists": "Paula Koski, Esther Summer, KRSDJ",
     "venue": "Lasociaciøn",
     "url": "/events/2565656",
-    "attending": "47",
+    "attending": "60",
     "image": ""
   },
   {
@@ -1016,10 +334,21 @@
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T09:00:00.000",
-    "artists": "THC, FUKCNORMAL, Rubén Secaduras, Luska, Cerescente, FYLJA",
+    "artists": "THC, FUKCNORMAL, Rubén Secaduras, Luska, Dystopik, FYLJA, Cerescente",
     "venue": "TBA - ENTITY POWERED BY VOID ACCOUSTICS",
     "url": "/events/2568981",
-    "attending": "19",
+    "attending": "41",
+    "image": ""
+  },
+  {
+    "name": "SUBCERO CLUB x Hidden Grooves",
+    "date": "2026-11-27T00:00:00.000",
+    "start_time": "2026-11-27T23:00:00.000",
+    "end_time": "2026-11-28T05:00:00.000",
+    "artists": "Spyrow",
+    "venue": "Subcero Club",
+    "url": "/events/2574838",
+    "attending": "34",
     "image": ""
   },
   {
@@ -1030,7 +359,7 @@
     "artists": "",
     "venue": "Laboratorio Octogon",
     "url": "/events/2565049",
-    "attending": "7",
+    "attending": "8",
     "image": ""
   },
   {
@@ -1052,18 +381,7 @@
     "artists": "",
     "venue": "Cadavra",
     "url": "/events/2466292",
-    "attending": "2",
-    "image": ""
-  },
-  {
-    "name": "LAFRENCH",
-    "date": "2026-11-27T00:00:00.000",
-    "start_time": "2026-11-27T20:30:00.000",
-    "end_time": "2026-11-28T01:00:00.000",
-    "artists": "Barletti, Oliki",
-    "venue": "Fonico",
-    "url": "/events/2557654",
-    "attending": "2",
+    "attending": "4",
     "image": ""
   },
   {
@@ -1074,18 +392,40 @@
     "artists": "David Moleon, HARVAR, Renderkid, Suko",
     "venue": "Sala Oxido",
     "url": "/events/2570945",
+    "attending": "3",
+    "image": ""
+  },
+  {
+    "name": "LAFRENCH",
+    "date": "2026-11-27T00:00:00.000",
+    "start_time": "2026-11-27T21:00:00.000",
+    "end_time": "2026-11-28T00:00:00.000",
+    "artists": "Barletti, Oliki",
+    "venue": "Fonico",
+    "url": "/events/2557654",
     "attending": "2",
     "image": ""
   },
   {
-    "name": "SUBCERO CLUB x Hidden Grooves",
+    "name": "Davide D'Amico curates Kléo",
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:00:00.000",
-    "end_time": "2026-11-28T05:00:00.000",
-    "artists": "Spyrow",
-    "venue": "Subcero Club",
-    "url": "/events/2574838",
-    "attending": "1",
+    "end_time": "2026-11-28T06:00:00.000",
+    "artists": "Davide D'Amico, Kleo",
+    "venue": "Club Malasaña",
+    "url": "/events/2576151",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "EKHO / TRIBUTE TO TECHNO CESAR ALMENA & Nuke All Night Long Techno Classics",
+    "date": "2026-11-27T00:00:00.000",
+    "start_time": "2026-11-27T23:00:00.000",
+    "end_time": "2026-11-28T06:00:00.000",
+    "artists": "Nuke, CESAR ALMENA",
+    "venue": "ART Madrid Club",
+    "url": "/events/2584893",
+    "attending": "2",
     "image": ""
   },
   {
@@ -1100,24 +440,24 @@
     "image": ""
   },
   {
-    "name": "Davide D'Amico curates Kléo",
+    "name": "The Flat: Chris Gorrie",
     "date": "2026-11-27T00:00:00.000",
-    "start_time": "2026-11-27T23:00:00.000",
-    "end_time": "2026-11-28T06:00:00.000",
-    "artists": "Davide D'Amico, Kleo",
-    "venue": "Club Malasaña",
-    "url": "/events/2576151",
-    "attending": "0",
+    "start_time": "2026-11-27T22:00:00.000",
+    "end_time": "2026-11-28T03:00:00.000",
+    "artists": "Chris Gorrie",
+    "venue": "Flat HiFi Bar",
+    "url": "/events/2589444",
+    "attending": "1",
     "image": ""
   },
   {
-    "name": "EKHO / TRIBUTE TO TECHNO CESAR ALMENA & Nuke All Night Long Techno Classics",
+    "name": "LEMONADE x PPM - Goya Social Club",
     "date": "2026-11-27T00:00:00.000",
-    "start_time": "2026-11-27T23:00:00.000",
+    "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T06:00:00.000",
-    "artists": "Nuke, CESAR ALMENA",
-    "venue": "ART Madrid Club",
-    "url": "/events/2584893",
+    "artists": "Taranco, Manolaco",
+    "venue": "Goya Social Club",
+    "url": "/events/2591292",
     "attending": "0",
     "image": ""
   },
@@ -1129,7 +469,18 @@
     "artists": "Cassius, Kapote",
     "venue": "Lula Club",
     "url": "/events/2490565",
-    "attending": "100",
+    "attending": "155",
+    "image": ""
+  },
+  {
+    "name": "Partiboi69 pres. Life Extension: Partiboi69 / Juicy Romance / Gerardo Niva",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T06:00:00.000",
+    "artists": "Partiboi69, Juicy Romance, Gerardo Niva",
+    "venue": "Mondo",
+    "url": "/events/2556872",
+    "attending": "69",
     "image": ""
   },
   {
@@ -1140,29 +491,7 @@
     "artists": "Dasha Rush, Phara, Laia, Liszt",
     "venue": "The Bassement",
     "url": "/events/2555934",
-    "attending": "39",
-    "image": ""
-  },
-  {
-    "name": "Partiboi69 pres. Life Extension: Partiboi69 / Juicy Romance / Gerardo Niva",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T23:59:00.000",
-    "end_time": "2026-11-29T06:00:00.000",
-    "artists": "Partiboi69, Juicy Romance, Gerardo Niva",
-    "venue": "Sala Cocó",
-    "url": "/events/2556872",
-    "attending": "34",
-    "image": ""
-  },
-  {
-    "name": "CRIMINAL CRISIS with Mor Elian",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T23:59:00.000",
-    "end_time": "2026-11-29T06:00:00.000",
-    "artists": "Mor Elian, frankydrama, Valle, BOTHER",
-    "venue": "Cadavra",
-    "url": "/events/2390778",
-    "attending": "17",
+    "attending": "54",
     "image": ""
   },
   {
@@ -1173,18 +502,62 @@
     "artists": "Wally Lopez",
     "venue": "LAB theCLUB",
     "url": "/events/2567445",
-    "attending": "17",
+    "attending": "32",
     "image": ""
   },
   {
-    "name": "Kommune #27",
+    "name": "Techno Mood Club 2.0 I Specka Club",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T06:00:00.000",
+    "artists": "Wavesound",
+    "venue": "Specka",
+    "url": "/events/2572146",
+    "attending": "27",
+    "image": ""
+  },
+  {
+    "name": "CRIMINAL CRISIS with Mor Elian",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T06:00:00.000",
+    "artists": "Mor Elian, frankydrama, Valle, BOTHER",
+    "venue": "Cadavra",
+    "url": "/events/2390778",
+    "attending": "29",
+    "image": ""
+  },
+  {
+    "name": "Kommune - Fall edition ",
     "date": "2026-11-27T00:00:00.000",
     "start_time": "2026-11-27T23:59:00.000",
     "end_time": "2026-11-28T23:59:00.000",
     "artists": "afumedecaroz0, findPeaks, WO KEM",
     "venue": "Hangar48 Club",
     "url": "/events/2529306",
-    "attending": "11",
+    "attending": "20",
+    "image": ""
+  },
+  {
+    "name": "PLURIEL",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T06:00:00.000",
+    "artists": "Roma Farah",
+    "venue": "Hangar48 Club",
+    "url": "/events/2576770",
+    "attending": "17",
+    "image": ""
+  },
+  {
+    "name": "HOUSENATION: Dimmish, Irene Gutierrez, Yannik",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T06:00:00.000",
+    "artists": "Dimmish",
+    "venue": "EL SÓTANO",
+    "url": "/events/2538598",
+    "attending": "14",
     "image": ""
   },
   {
@@ -1199,39 +572,6 @@
     "image": ""
   },
   {
-    "name": "PLURIEL",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T23:59:00.000",
-    "end_time": "2026-11-29T06:00:00.000",
-    "artists": "Roma Farah",
-    "venue": "Hangar48 Club",
-    "url": "/events/2576770",
-    "attending": "10",
-    "image": ""
-  },
-  {
-    "name": "Techno Mood Club 2.0 I Specka Club",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T23:59:00.000",
-    "end_time": "2026-11-29T06:00:00.000",
-    "artists": "Wavesound",
-    "venue": "Specka",
-    "url": "/events/2572146",
-    "attending": "9",
-    "image": ""
-  },
-  {
-    "name": "HOUSENATION: Dimmish, Irene Gutierrez, Yannik",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T23:59:00.000",
-    "end_time": "2026-11-29T06:00:00.000",
-    "artists": "Dimmish",
-    "venue": "EL SÓTANO",
-    "url": "/events/2538598",
-    "attending": "8",
-    "image": ""
-  },
-  {
     "name": "28 Builder$ I Specka Live",
     "date": "2026-11-28T00:00:00.000",
     "start_time": "2026-11-28T19:30:00.000",
@@ -1239,7 +579,7 @@
     "artists": "",
     "venue": "Specka",
     "url": "/events/2569246",
-    "attending": "7",
+    "attending": "9",
     "image": ""
   },
   {
@@ -1250,7 +590,7 @@
     "artists": "",
     "venue": "High Club Room",
     "url": "/events/2568941",
-    "attending": "4",
+    "attending": "8",
     "image": ""
   },
   {
@@ -1261,7 +601,18 @@
     "artists": "Groovemami",
     "venue": "Skin Club",
     "url": "/events/2586018",
-    "attending": "0",
+    "attending": "8",
+    "image": ""
+  },
+  {
+    "name": "Blend · Johnny Reckless + Nacho Larache + Marcos Boricua",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T06:00:00.000",
+    "artists": "Marcos Boricua",
+    "venue": "berlinClub",
+    "url": "/events/2587040",
+    "attending": "1",
     "image": ""
   },
   {
@@ -1269,10 +620,21 @@
     "date": "2026-11-28T00:00:00.000",
     "start_time": "2026-11-28T23:59:00.000",
     "end_time": "2026-11-29T10:00:00.000",
-    "artists": "Elias the Prophet, J.C., Safia (2), PW DISTORTION, Krahm, Santek, Fgdj, Rodri Martin",
+    "artists": "Elias the Prophet, J.C., Safia (2), Safia, PW DISTORTION, Krahm, Santek, Fgdj, Rodri Martin, NITTA",
     "venue": "TBA - Powered by: Void Acoustics",
     "url": "/events/2568889",
-    "attending": "62",
+    "attending": "81",
+    "image": ""
+  },
+  {
+    "name": "CasaBPM - PREVIA x KINKI",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T18:00:00.000",
+    "end_time": "2026-11-28T23:00:00.000",
+    "artists": "KSAL, NITTA",
+    "venue": "KINKI COCKTAIL CLUB",
+    "url": "/events/2575852",
+    "attending": "42",
     "image": ""
   },
   {
@@ -1283,18 +645,7 @@
     "artists": "Olga Korol, Priku, Human Halo, Giorgio Robles, Vincent Giumelli",
     "venue": "Next Clubbing",
     "url": "/events/2527919",
-    "attending": "19",
-    "image": ""
-  },
-  {
-    "name": "CasaBPM - PREVIA x KINKI",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T18:00:00.000",
-    "end_time": "2026-11-28T23:00:00.000",
-    "artists": "KSAL",
-    "venue": "KINKI COCKTAIL CLUB",
-    "url": "/events/2575852",
-    "attending": "16",
+    "attending": "21",
     "image": ""
   },
   {
@@ -1305,7 +656,29 @@
     "artists": "DJ Marta, Day-Mar, Da Terror, Marian Dacal, Netherworld, Juanma (CL), Alex T (UK)",
     "venue": "Fabrik",
     "url": "/events/2500649",
-    "attending": "10",
+    "attending": "12",
+    "image": ""
+  },
+  {
+    "name": "Soundbaths Radio 12",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T15:00:00.000",
+    "end_time": "2026-11-28T22:00:00.000",
+    "artists": "JZzz, Ellich, SIMOLAPS, Misla",
+    "venue": "The Social Hub Madrid",
+    "url": "/events/2590534",
+    "attending": "7",
+    "image": ""
+  },
+  {
+    "name": "RaveOut500: 'AllStars' VERSUS EDITION",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T08:00:00.000",
+    "artists": "H1pnos1s, Nahum Korm, NARCX",
+    "venue": "Laboratorio Octogon",
+    "url": "/events/2581894",
+    "attending": "4",
     "image": ""
   },
   {
@@ -1327,17 +700,6 @@
     "artists": "MIGO, JoyBoy",
     "venue": "Subcero Club",
     "url": "/events/2574845",
-    "attending": "2",
-    "image": ""
-  },
-  {
-    "name": "RaveOut500: 'AllStars' VERSUS EDITION",
-    "date": "2026-11-28T00:00:00.000",
-    "start_time": "2026-11-28T23:59:00.000",
-    "end_time": "2026-11-29T08:00:00.000",
-    "artists": "H1pnos1s, Nahum Korm, NARCX",
-    "venue": "Laboratorio Octogon",
-    "url": "/events/2581894",
     "attending": "2",
     "image": ""
   },
@@ -1372,6 +734,17 @@
     "venue": "Sala Groove",
     "url": "/events/2566401",
     "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "HïGroove (12th Edition) NORO$T x CLUB K",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:59:00.000",
+    "end_time": "2026-11-29T10:00:00.000",
+    "artists": "NORO$T, ANÏA",
+    "venue": "TBA - CLUB K ",
+    "url": "/events/2590640",
+    "attending": "2",
     "image": ""
   },
   {
@@ -1419,6 +792,28 @@
     "image": ""
   },
   {
+    "name": "The Flat: BIHABI",
+    "date": "2026-11-28T00:00:00.000",
+    "start_time": "2026-11-28T23:00:00.000",
+    "end_time": "2026-11-29T03:00:00.000",
+    "artists": "BIHABI",
+    "venue": "Flat HiFi Bar",
+    "url": "/events/2589446",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "SUNDAY SERVICE",
+    "date": "2026-11-29T00:00:00.000",
+    "start_time": "2026-11-29T17:00:00.000",
+    "end_time": "2026-11-29T22:00:00.000",
+    "artists": "Hota., Yahaira, Jay Luna",
+    "venue": "Nubel",
+    "url": "/events/2581810",
+    "attending": "145",
+    "image": ""
+  },
+  {
     "name": "BOSSA TARDEO: Héctor Pericet ALL DAY LONG",
     "date": "2026-11-29T00:00:00.000",
     "start_time": "2026-11-29T18:00:00.000",
@@ -1426,7 +821,7 @@
     "artists": "Héctor Pericet",
     "venue": "EL SÓTANO",
     "url": "/events/2554353",
-    "attending": "24",
+    "attending": "40",
     "image": ""
   },
   {
@@ -1441,17 +836,6 @@
     "image": ""
   },
   {
-    "name": "SUNDAY SERVICE",
-    "date": "2026-11-29T00:00:00.000",
-    "start_time": "2026-11-29T17:00:00.000",
-    "end_time": "2026-11-29T22:00:00.000",
-    "artists": "Hota., Yahaira, Jay Luna",
-    "venue": "Nubel",
-    "url": "/events/2581810",
-    "attending": "9",
-    "image": ""
-  },
-  {
     "name": "RIOT CLUB: Babylon Whore, Arok Shiva, BIGOT3X",
     "date": "2026-11-29T00:00:00.000",
     "start_time": "2026-11-29T23:59:00.000",
@@ -1459,7 +843,7 @@
     "artists": "Babylon Whore, Arok Shiva, Bigot3x (2)",
     "venue": "EL SÓTANO",
     "url": "/events/2553248",
-    "attending": "1",
+    "attending": "10",
     "image": ""
   },
   {
@@ -1492,7 +876,18 @@
     "artists": "BLCKWA, KLAU (6)",
     "venue": "La Parcería",
     "url": "/events/2580440",
-    "attending": "0",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "Elements Cave: JvggedDoggie (All Night Long Bday) + Nixy + JayVi + Pulpix",
+    "date": "2026-12-02T00:00:00.000",
+    "start_time": "2026-12-02T23:59:00.000",
+    "end_time": "2026-12-03T05:00:00.000",
+    "artists": "JvggedDoggie, Nixy, Pulpix, JayVi",
+    "venue": "Sala El Sol",
+    "url": "/events/2589842",
+    "attending": "10",
     "image": ""
   },
   {
@@ -1503,7 +898,7 @@
     "artists": "Answer Code Request",
     "venue": "Cadavra",
     "url": "/events/2577035",
-    "attending": "43",
+    "attending": "75",
     "image": ""
   },
   {
@@ -1514,7 +909,18 @@
     "artists": "Brisa Then",
     "venue": "EL SÓTANO",
     "url": "/events/2583587",
-    "attending": "13",
+    "attending": "32",
+    "image": ""
+  },
+  {
+    "name": "HYBRID: TASUIK",
+    "date": "2026-12-03T00:00:00.000",
+    "start_time": "2026-12-03T23:00:00.000",
+    "end_time": "2026-12-04T05:00:00.000",
+    "artists": "",
+    "venue": "Sala Independance Club",
+    "url": "/events/2589312",
+    "attending": "26",
     "image": ""
   },
   {
@@ -1534,7 +940,7 @@
     "start_time": "2026-12-03T23:59:00.000",
     "end_time": "2026-12-04T05:30:00.000",
     "artists": "Eliza Rose, Gerardo Niva, doccudder",
-    "venue": "Sala Cocó",
+    "venue": "Mondo",
     "url": "/events/2564882",
     "attending": "1",
     "image": ""
@@ -1558,7 +964,7 @@
     "artists": "",
     "venue": "Strong the Club",
     "url": "/events/2576921",
-    "attending": "47",
+    "attending": "60",
     "image": ""
   },
   {
@@ -1569,18 +975,7 @@
     "artists": "AMOR MUSIC",
     "venue": "Lula Club",
     "url": "/events/2554465",
-    "attending": "26",
-    "image": ""
-  },
-  {
-    "name": "TORMENTA: Bembi B2B CAMILA DI RAUSO, DJ CHRIS, Giulia Mad B2B INA HOUSEZ, Vico Deep, Yhago",
-    "date": "2026-12-04T00:00:00.000",
-    "start_time": "2026-12-04T23:59:00.000",
-    "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Bembi, Giulia Mad, Vico Deep, Yhago",
-    "venue": "EL SÓTANO",
-    "url": "/events/2571478",
-    "attending": "7",
+    "attending": "48",
     "image": ""
   },
   {
@@ -1591,7 +986,18 @@
     "artists": "DJ ANGEL (fr), Estella Boersma, Luxi Villar, Ania Bruster",
     "venue": "The Bassement",
     "url": "/events/2578122",
-    "attending": "4",
+    "attending": "10",
+    "image": ""
+  },
+  {
+    "name": "TORMENTA: Bembi B2B CAMILA DI RAUSO, DJ CHRIS, Giulia Mad B2B INA HOUSEZ, Vico Deep, Yhago",
+    "date": "2026-12-04T00:00:00.000",
+    "start_time": "2026-12-04T23:59:00.000",
+    "end_time": "2026-12-06T06:00:00.000",
+    "artists": "Bembi, Camila Di Rauso, Giulia Mad, Vico Deep, Yhago",
+    "venue": "EL SÓTANO",
+    "url": "/events/2571478",
+    "attending": "9",
     "image": ""
   },
   {
@@ -1606,6 +1012,28 @@
     "image": ""
   },
   {
+    "name": "BOOTH: OPEN DECKS",
+    "date": "2026-12-04T00:00:00.000",
+    "start_time": "2026-12-04T23:59:00.000",
+    "end_time": "2026-12-05T06:00:00.000",
+    "artists": "REGI D, Joseph Platz, MENTA",
+    "venue": "Cadavra",
+    "url": "/events/2587073",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "La Ropa · Miguel Agnes & Sasa Yagüe",
+    "date": "2026-12-04T00:00:00.000",
+    "start_time": "2026-12-04T23:59:00.000",
+    "end_time": "2026-12-05T06:00:00.000",
+    "artists": "",
+    "venue": "berlinClub",
+    "url": "/events/2590005",
+    "attending": "0",
+    "image": ""
+  },
+  {
     "name": "Signature - ETHICAL CHAOS (Warehouse)",
     "date": "2026-12-04T00:00:00.000",
     "start_time": "2026-12-04T23:59:00.000",
@@ -1613,18 +1041,18 @@
     "artists": "Taylor Shockley, Lyonel, Lorenzo [ES], Regue, Avo (ES)",
     "venue": "TBA - Secret Location",
     "url": "/events/2573709",
-    "attending": "27",
+    "attending": "49",
     "image": ""
   },
   {
-    "name": "MyPleasure // ANNIVERSARY WEEK // Intro",
+    "name": "ITACA V ANIVERSARIO WHIT Reitze, Miguel Rivas, Ana Sant & MORE",
     "date": "2026-12-04T00:00:00.000",
-    "start_time": "2026-12-04T22:00:00.000",
-    "end_time": "2026-12-05T06:00:00.000",
-    "artists": "",
-    "venue": "Sala Zenith",
-    "url": "/events/2501690",
-    "attending": "7",
+    "start_time": "2026-12-04T23:59:00.000",
+    "end_time": "2026-12-05T09:00:00.000",
+    "artists": "Miguel Rivas, Reitze, NVMB, JRG, P1P3, Ana Sant",
+    "venue": "TBA - Powered by Void Acoustics",
+    "url": "/events/2588521",
+    "attending": "39",
     "image": ""
   },
   {
@@ -1632,10 +1060,21 @@
     "date": "2026-12-04T00:00:00.000",
     "start_time": "2026-12-04T23:00:00.000",
     "end_time": "2026-12-05T06:00:00.000",
-    "artists": "Charlotte (FR), Le Nomad",
+    "artists": "Charlotte (FR), Le Nomad, Diego (8)",
     "venue": "Goya Social Club",
     "url": "/events/2568762",
-    "attending": "7",
+    "attending": "23",
+    "image": ""
+  },
+  {
+    "name": "MyPleasure // ANNIVERSARY WEEK // Intro",
+    "date": "2026-12-04T00:00:00.000",
+    "start_time": "2026-12-04T22:00:00.000",
+    "end_time": "2026-12-05T06:00:00.000",
+    "artists": "Subb-an, Elwood",
+    "venue": "Sala Zenith",
+    "url": "/events/2501690",
+    "attending": "9",
     "image": ""
   },
   {
@@ -1646,7 +1085,7 @@
     "artists": "Yakruna, Javi Infantes, Not A Headliner, Makam, Mystral, exuvia, Valody, Vitreoux",
     "venue": "TBA - Secret Location",
     "url": "/events/2559942",
-    "attending": "80",
+    "attending": "103",
     "image": ""
   },
   {
@@ -1655,9 +1094,9 @@
     "start_time": "2026-12-05T23:59:00.000",
     "end_time": "2026-12-06T06:00:00.000",
     "artists": "Miss Kittin, Kendal, DJ SWISHERMAN",
-    "venue": "Sala Cocó",
+    "venue": "Mondo",
     "url": "/events/2564884",
-    "attending": "32",
+    "attending": "40",
     "image": ""
   },
   {
@@ -1665,10 +1104,43 @@
     "date": "2026-12-05T00:00:00.000",
     "start_time": "2026-12-05T23:59:00.000",
     "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Huerta",
+    "artists": "Huerta, Luska",
     "venue": "Cadavra",
     "url": "/events/2502680",
+    "attending": "21",
+    "image": ""
+  },
+  {
+    "name": "Tortilla",
+    "date": "2026-12-05T00:00:00.000",
+    "start_time": "2026-12-05T18:30:00.000",
+    "end_time": "2026-12-05T23:30:00.000",
+    "artists": "",
+    "venue": "High Club Room",
+    "url": "/events/2569647",
     "attending": "17",
+    "image": ""
+  },
+  {
+    "name": "ROOM ONE with Raúl Pacheco, Sebastian Ledher",
+    "date": "2026-12-05T00:00:00.000",
+    "start_time": "2026-12-05T23:00:00.000",
+    "end_time": "2026-12-06T06:00:00.000",
+    "artists": "Raúl Pacheco, Sebastian Ledher",
+    "venue": "LAB theCLUB",
+    "url": "/events/2570428",
+    "attending": "10",
+    "image": ""
+  },
+  {
+    "name": "TORMENTA: Bembi B2B CAMILA DI RAUSO, DJ CHRIS, Giulia Mad B2B INA HOUSEZ, Vico Deep, Yhago",
+    "date": "2026-12-04T00:00:00.000",
+    "start_time": "2026-12-04T23:59:00.000",
+    "end_time": "2026-12-06T06:00:00.000",
+    "artists": "Bembi, Camila Di Rauso, Giulia Mad, Vico Deep, Yhago",
+    "venue": "EL SÓTANO",
+    "url": "/events/2571478",
+    "attending": "9",
     "image": ""
   },
   {
@@ -1683,35 +1155,13 @@
     "image": ""
   },
   {
-    "name": "TORMENTA: Bembi B2B CAMILA DI RAUSO, DJ CHRIS, Giulia Mad B2B INA HOUSEZ, Vico Deep, Yhago",
-    "date": "2026-12-04T00:00:00.000",
-    "start_time": "2026-12-04T23:59:00.000",
-    "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Bembi, Giulia Mad, Vico Deep, Yhago",
-    "venue": "EL SÓTANO",
-    "url": "/events/2571478",
-    "attending": "7",
-    "image": ""
-  },
-  {
-    "name": "ROOM ONE with Raúl Pacheco, Sebastian Ledher",
+    "name": "Destruktion #08 I Specka Club",
     "date": "2026-12-05T00:00:00.000",
-    "start_time": "2026-12-05T23:00:00.000",
+    "start_time": "2026-12-05T23:59:00.000",
     "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Raúl Pacheco, Sebastian Ledher",
-    "venue": "LAB theCLUB",
-    "url": "/events/2570428",
-    "attending": "5",
-    "image": ""
-  },
-  {
-    "name": "Tortilla",
-    "date": "2026-12-05T00:00:00.000",
-    "start_time": "2026-12-05T18:30:00.000",
-    "end_time": "2026-12-05T23:30:00.000",
-    "artists": "",
-    "venue": "High Club Room",
-    "url": "/events/2569647",
+    "artists": "Vernichter, Vitorio Testa",
+    "venue": "Specka",
+    "url": "/events/2585396",
     "attending": "4",
     "image": ""
   },
@@ -1723,18 +1173,18 @@
     "artists": "Ismael Rivas, Ivan Pica, David Berna",
     "venue": "EL SÓTANO",
     "url": "/events/2582601",
-    "attending": "1",
+    "attending": "2",
     "image": ""
   },
   {
-    "name": "Destruktion #08 I Specka Club",
+    "name": "Jazzy Club · Dorian Paic + Álvaro Medina BDAY + DHERMIDA + Manu Rochina",
     "date": "2026-12-05T00:00:00.000",
     "start_time": "2026-12-05T23:59:00.000",
     "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Vernichter, Vitorio Testa",
-    "venue": "Specka",
-    "url": "/events/2585396",
-    "attending": "0",
+    "artists": "Dorian Paic, Alvaro Medina, DHERMIDA",
+    "venue": "berlinClub",
+    "url": "/events/2590013",
+    "attending": "1",
     "image": ""
   },
   {
@@ -1745,7 +1195,7 @@
     "artists": "Ben Sims, Boston 168, Chlär, Chontane, Cloudy, Colin Benders, DAX J, Exos, Lewis Fautzi, 999999999, BENZA, Vilchezz, Candy Cox, Dave Clarke, Disguised, DYEN, Flug, Franzizca., HERMETICA, Montero, James Ruskin, Neon Graveyard, Nuke, OGUZ, Patrick Mason, Paula Cazenave, Quest, SHDW, ÜBERKIKZ",
     "venue": "Fabrik",
     "url": "/events/2537478",
-    "attending": "81",
+    "attending": "93",
     "image": ""
   },
   {
@@ -1753,32 +1203,10 @@
     "date": "2026-12-05T00:00:00.000",
     "start_time": "2026-12-05T23:59:00.000",
     "end_time": "2026-12-06T10:00:00.000",
-    "artists": "azul, beltranz, Elena Barker, Blue Terrain, colell, Deceit, Claws",
+    "artists": "beltranz, Elena Barker, Blue Terrain, colell, Deceit, Claws",
     "venue": "TBA - LFO",
     "url": "/events/2548283",
-    "attending": "49",
-    "image": ""
-  },
-  {
-    "name": "HOSPITAL 30 Aniversario by TWIST DNB CLUB +IBOGA+HOSPITALITY",
-    "date": "2026-12-05T00:00:00.000",
-    "start_time": "2026-12-05T23:59:00.000",
-    "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Camo & Krooked, Metrik, Pola & Bryson, Gabriella Bongo",
-    "venue": "La Riviera",
-    "url": "/events/2503261",
-    "attending": "36",
-    "image": ""
-  },
-  {
-    "name": "Twist Club e Iboga present: Hospitality 30th Anniversary Madrid",
-    "date": "2026-12-05T00:00:00.000",
-    "start_time": "2026-12-05T23:59:00.000",
-    "end_time": "2026-12-06T06:00:00.000",
-    "artists": "Camo & Krooked, Metrik, Pola & Bryson, Nu:Tone, Daxta",
-    "venue": "La Riviera",
-    "url": "/events/2547126",
-    "attending": "25",
+    "attending": "65",
     "image": ""
   },
   {
@@ -1789,7 +1217,29 @@
     "artists": "Belkan, Djen, LoloRez, Maga Knaup",
     "venue": "Sala Siroco",
     "url": "/events/2578318",
-    "attending": "16",
+    "attending": "50",
+    "image": ""
+  },
+  {
+    "name": "HOSPITAL 30 Aniversario by TWIST DNB CLUB +IBOGA+HOSPITALITY",
+    "date": "2026-12-05T00:00:00.000",
+    "start_time": "2026-12-05T23:59:00.000",
+    "end_time": "2026-12-06T06:00:00.000",
+    "artists": "Camo & Krooked, Metrik, Pola & Bryson, Gabriella Bongo",
+    "venue": "La Riviera",
+    "url": "/events/2503261",
+    "attending": "39",
+    "image": ""
+  },
+  {
+    "name": "Twist Club e Iboga present: Hospitality 30th Anniversary Madrid",
+    "date": "2026-12-05T00:00:00.000",
+    "start_time": "2026-12-05T23:59:00.000",
+    "end_time": "2026-12-06T06:00:00.000",
+    "artists": "Camo & Krooked, Metrik, Pola & Bryson, Nu:Tone, Daxta",
+    "venue": "La Riviera",
+    "url": "/events/2547126",
+    "attending": "32",
     "image": ""
   },
   {
@@ -1804,14 +1254,36 @@
     "image": ""
   },
   {
+    "name": "La Gloria: DJ Hell - Asunción Dj",
+    "date": "2026-12-05T00:00:00.000",
+    "start_time": "2026-12-05T18:00:00.000",
+    "end_time": "2026-12-05T23:00:00.000",
+    "artists": "DJ Hell",
+    "venue": "Club Malasaña",
+    "url": "/events/2586410",
+    "attending": "4",
+    "image": ""
+  },
+  {
     "name": "MyPleasure // ANNIVERSARY WEEK // Foreplay",
     "date": "2026-12-05T00:00:00.000",
     "start_time": "2026-12-05T22:00:00.000",
     "end_time": "2026-12-06T06:00:00.000",
-    "artists": "",
+    "artists": "Marcos in Dub, Diskoan",
     "venue": "Sala ART",
     "url": "/events/2501697",
     "attending": "3",
+    "image": ""
+  },
+  {
+    "name": "Nasty x Goya",
+    "date": "2026-12-05T00:00:00.000",
+    "start_time": "2026-12-05T23:59:00.000",
+    "end_time": "2026-12-06T06:00:00.000",
+    "artists": "Paco Nunez, Toledo",
+    "venue": "Goya Social Club",
+    "url": "/events/2590166",
+    "attending": "0",
     "image": ""
   },
   {
@@ -1821,8 +1293,8 @@
     "end_time": "2026-12-06T08:00:00.000",
     "artists": "",
     "venue": "Laboratorio Octogon",
-    "url": "/events/2579730",
-    "attending": "2",
+    "url": "/events/2589679",
+    "attending": "0",
     "image": ""
   },
   {
@@ -1833,7 +1305,7 @@
     "artists": "Yanamaste, Fadi Mohem, Yant, James Newmarch, Voicedrone, Laia, Roll Dann",
     "venue": "The Bassement",
     "url": "/events/2560586",
-    "attending": "82",
+    "attending": "130",
     "image": ""
   },
   {
@@ -1842,9 +1314,9 @@
     "start_time": "2026-12-06T23:59:00.000",
     "end_time": "2026-12-07T08:00:00.000",
     "artists": "DJ Heartstring, Gerardo Niva, SAIDAH",
-    "venue": "Sala Cocó",
+    "venue": "Mondo",
     "url": "/events/2564886",
-    "attending": "57",
+    "attending": "73",
     "image": ""
   },
   {
@@ -1855,7 +1327,7 @@
     "artists": "Asora, Arok Shiva",
     "venue": "EL SÓTANO",
     "url": "/events/2577012",
-    "attending": "10",
+    "attending": "11",
     "image": ""
   },
   {
@@ -1866,7 +1338,7 @@
     "artists": "Dudu, Héctor Pericet, Julio Machicado",
     "venue": "EL SÓTANO",
     "url": "/events/2577087",
-    "attending": "10",
+    "attending": "11",
     "image": ""
   },
   {
@@ -1877,7 +1349,18 @@
     "artists": "VERSVS, FIGUREX",
     "venue": "Specka",
     "url": "/events/2582149",
-    "attending": "3",
+    "attending": "6",
+    "image": ""
+  },
+  {
+    "name": "Lescat Night · Demattei + GINO GENTILI + Nahuel Farina B2B Nico Spina",
+    "date": "2026-12-06T00:00:00.000",
+    "start_time": "2026-12-06T23:59:00.000",
+    "end_time": "2026-12-07T06:00:00.000",
+    "artists": "Demattei, GINO GENTILI, Nahuel Farina, Nico Spina",
+    "venue": "berlinClub",
+    "url": "/events/2590014",
+    "attending": "1",
     "image": ""
   },
   {
@@ -1888,7 +1371,18 @@
     "artists": "DJ Rolando, VRØD, Themine, Margott (EX)",
     "venue": "Sala Independance Club",
     "url": "/events/2549129",
-    "attending": "144",
+    "attending": "158",
+    "image": ""
+  },
+  {
+    "name": "COLDCUES Off-line #1",
+    "date": "2026-12-06T00:00:00.000",
+    "start_time": "2026-12-06T23:59:00.000",
+    "end_time": "2026-12-07T06:00:00.000",
+    "artists": "",
+    "venue": "TBA - LFO.exp",
+    "url": "/events/2585670",
+    "attending": "41",
     "image": ""
   },
   {
@@ -1899,7 +1393,7 @@
     "artists": "BASHKKA, Call Super, Ketiov",
     "venue": "LAB theCLUB",
     "url": "/events/2501712",
-    "attending": "8",
+    "attending": "10",
     "image": ""
   },
   {
@@ -1910,18 +1404,7 @@
     "artists": "Sergio Sánchez",
     "venue": "Casabanchel",
     "url": "/events/2581374",
-    "attending": "1",
-    "image": ""
-  },
-  {
-    "name": "COLDCUES Off-line",
-    "date": "2026-12-06T00:00:00.000",
-    "start_time": "2026-12-06T23:59:00.000",
-    "end_time": "2026-12-07T06:00:00.000",
-    "artists": "",
-    "venue": "TBA - LFO.exp",
-    "url": "/events/2585670",
-    "attending": "0",
+    "attending": "4",
     "image": ""
   },
   {
@@ -1930,9 +1413,9 @@
     "start_time": "2026-12-07T23:59:00.000",
     "end_time": "2026-12-08T08:00:00.000",
     "artists": "HI-LO, Gerardo Niva, S3PPA",
-    "venue": "Sala Cocó",
+    "venue": "Mondo",
     "url": "/events/2564891",
-    "attending": "24",
+    "attending": "28",
     "image": ""
   },
   {
@@ -1943,29 +1426,18 @@
     "artists": "Allisson Nunes, Highme",
     "venue": "EL SÓTANO",
     "url": "/events/2578051",
-    "attending": "7",
+    "attending": "14",
     "image": ""
   },
   {
-    "name": "Phase Invites Bootleg",
-    "date": "2026-12-07T00:00:00.000",
-    "start_time": "2026-12-07T23:00:00.000",
-    "end_time": "2026-12-08T10:00:00.000",
-    "artists": "",
-    "venue": "TBA - LFO",
-    "url": "/events/2584117",
-    "attending": "3",
-    "image": ""
-  },
-  {
-    "name": "MONDAY NIGHT",
+    "name": "Mad Rave: Nigabba (All Night Long - Bday) VS - xarky + JAWS + Jav Jav + Pzs",
     "date": "2026-12-07T00:00:00.000",
     "start_time": "2026-12-07T23:59:00.000",
     "end_time": "2026-12-08T06:00:00.000",
-    "artists": "",
-    "venue": "Lula Club",
-    "url": "/events/2554485",
-    "attending": "1",
+    "artists": "Nigabba, xarky, JAWS",
+    "venue": "Sala El Sol",
+    "url": "/events/2589853",
+    "attending": "13",
     "image": ""
   },
   {
@@ -1976,6 +1448,28 @@
     "artists": "Cynth",
     "venue": "Specka",
     "url": "/events/2579592",
+    "attending": "10",
+    "image": ""
+  },
+  {
+    "name": "Phase Invites Bootleg",
+    "date": "2026-12-07T00:00:00.000",
+    "start_time": "2026-12-07T23:00:00.000",
+    "end_time": "2026-12-08T10:00:00.000",
+    "artists": "",
+    "venue": "TBA - LFO",
+    "url": "/events/2584117",
+    "attending": "7",
+    "image": ""
+  },
+  {
+    "name": "YUKI'S HOUSE",
+    "date": "2026-12-07T00:00:00.000",
+    "start_time": "2026-12-07T23:59:00.000",
+    "end_time": "2026-12-08T06:00:00.000",
+    "artists": "Alvaro Medina, Calabasa, Hessa",
+    "venue": "Lula Club",
+    "url": "/events/2554485",
     "attending": "1",
     "image": ""
   },
@@ -1987,7 +1481,7 @@
     "artists": "Oscar Blue, PW DISTORTION, Yiye",
     "venue": "Lasociaciøn",
     "url": "/events/2558220",
-    "attending": "6",
+    "attending": "9",
     "image": ""
   },
   {
@@ -1995,10 +1489,10 @@
     "date": "2026-12-07T00:00:00.000",
     "start_time": "2026-12-07T23:59:00.000",
     "end_time": "2026-12-08T06:00:00.000",
-    "artists": "Ssero, Dellavega",
+    "artists": "Ssero, Dellavega, Giannattasio",
     "venue": "Goya Social Club",
     "url": "/events/2564372",
-    "attending": "4",
+    "attending": "9",
     "image": ""
   },
   {
@@ -2006,10 +1500,21 @@
     "date": "2026-12-07T00:00:00.000",
     "start_time": "2026-12-07T22:00:00.000",
     "end_time": "2026-12-08T08:00:00.000",
-    "artists": "",
+    "artists": "Byron Yeates, Josh Caffé",
     "venue": "TBA - Secret Location (Madrid)",
     "url": "/events/2501735",
-    "attending": "2",
+    "attending": "3",
+    "image": ""
+  },
+  {
+    "name": "Nowner Club - Ruff, Jeff Cub, Meana & More",
+    "date": "2026-12-07T00:00:00.000",
+    "start_time": "2026-12-07T23:30:00.000",
+    "end_time": "2026-12-08T06:00:00.000",
+    "artists": "JEFF CUB., MEANA, SVNZ., JHONSON.",
+    "venue": "Sala Siroco",
+    "url": "/events/2588423",
+    "attending": "3",
     "image": ""
   },
   {
@@ -2020,7 +1525,40 @@
     "artists": "Abel Ramos, Cristian Varela",
     "venue": "Sala Groove",
     "url": "/events/2581954",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "PORTAL 61 - 7 DICIEMBRE: Lunes con sabor a Sábado",
+    "date": "2026-12-07T00:00:00.000",
+    "start_time": "2026-12-07T23:59:00.000",
+    "end_time": "2026-12-08T08:00:00.000",
+    "artists": "Atrâm, Quka, ABAD MANNERS",
+    "venue": "Laboratorio Octogon",
+    "url": "/events/2586669",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "Elements Cave x DARKMASS",
+    "date": "2026-12-09T00:00:00.000",
+    "start_time": "2026-12-09T23:59:00.000",
+    "end_time": "2026-12-10T05:00:00.000",
+    "artists": "Trenzark",
+    "venue": "Sala El Sol",
+    "url": "/events/2589849",
     "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "ANFANG FAM DAY",
+    "date": "2026-12-10T00:00:00.000",
+    "start_time": "2026-12-10T23:59:00.000",
+    "end_time": "2026-12-11T05:30:00.000",
+    "artists": "Jakka, Nix (1)",
+    "venue": "Cadavra",
+    "url": "/events/2587231",
+    "attending": "16",
     "image": ""
   },
   {
@@ -2031,7 +1569,7 @@
     "artists": "Don Amor, PROBLEMTK",
     "venue": "EL SÓTANO",
     "url": "/events/2580302",
-    "attending": "3",
+    "attending": "14",
     "image": ""
   },
   {
@@ -2042,7 +1580,18 @@
     "artists": "",
     "venue": "Lula Club",
     "url": "/events/2545107",
-    "attending": "0",
+    "attending": "6",
+    "image": ""
+  },
+  {
+    "name": "HYBRID: ARCEX",
+    "date": "2026-12-10T00:00:00.000",
+    "start_time": "2026-12-10T23:00:00.000",
+    "end_time": "2026-12-11T05:00:00.000",
+    "artists": "",
+    "venue": "Sala Independance Club",
+    "url": "/events/2589320",
+    "attending": "3",
     "image": ""
   },
   {
@@ -2064,7 +1613,7 @@
     "artists": "Sophia Violet, Milion, DJ Co.kr",
     "venue": "Club Magno",
     "url": "/events/2527181",
-    "attending": "2",
+    "attending": "3",
     "image": ""
   },
   {
@@ -2075,7 +1624,7 @@
     "artists": "AEREA, Ana Alves, Di3GO, TWO/THREE",
     "venue": "The Bassement",
     "url": "/events/2574626",
-    "attending": "1012",
+    "attending": "1073",
     "image": ""
   },
   {
@@ -2086,7 +1635,18 @@
     "artists": "Acid Pauli",
     "venue": "Sala Villanos",
     "url": "/events/2483901",
-    "attending": "127",
+    "attending": "157",
+    "image": ""
+  },
+  {
+    "name": "Studio76 Experience: Justine Perry + Pilas + Jesus Riaño",
+    "date": "2026-12-11T00:00:00.000",
+    "start_time": "2026-12-11T23:59:00.000",
+    "end_time": "2026-12-12T09:00:00.000",
+    "artists": "Justine Perry, Pilas, Jesus Riaño",
+    "venue": "TBA - Powered by: Void Acoustics",
+    "url": "/events/2589465",
+    "attending": "58",
     "image": ""
   },
   {
@@ -2097,7 +1657,7 @@
     "artists": "PASTIGAY",
     "venue": "Hangar48 Club",
     "url": "/events/2573001",
-    "attending": "35",
+    "attending": "46",
     "image": ""
   },
   {
@@ -2108,18 +1668,7 @@
     "artists": "K Wata, harold. (ES)",
     "venue": "Casabanchel",
     "url": "/events/2579002",
-    "attending": "25",
-    "image": ""
-  },
-  {
-    "name": "GROSSOMODDO",
-    "date": "2026-12-11T00:00:00.000",
-    "start_time": "2026-12-11T23:59:00.000",
-    "end_time": "2026-12-12T06:00:00.000",
-    "artists": "",
-    "venue": "Lula Club",
-    "url": "/events/2534308",
-    "attending": "10",
+    "attending": "41",
     "image": ""
   },
   {
@@ -2130,18 +1679,18 @@
     "artists": "Carlos Alcañiz",
     "venue": "EL SÓTANO",
     "url": "/events/2578111",
-    "attending": "3",
+    "attending": "22",
     "image": ""
   },
   {
-    "name": "Planet Mambo I Specka Club",
+    "name": "GROSSOMODDO",
     "date": "2026-12-11T00:00:00.000",
     "start_time": "2026-12-11T23:59:00.000",
     "end_time": "2026-12-12T06:00:00.000",
-    "artists": "Aro Rey, Love Moreno",
-    "venue": "Specka",
-    "url": "/events/2582912",
-    "attending": "1",
+    "artists": "",
+    "venue": "Lula Club",
+    "url": "/events/2534308",
+    "attending": "20",
     "image": ""
   },
   {
@@ -2149,10 +1698,32 @@
     "date": "2026-12-11T00:00:00.000",
     "start_time": "2026-12-11T23:59:00.000",
     "end_time": "2026-12-12T06:00:00.000",
-    "artists": "Transparent Sound, Ed Warner, Sindicato Del Baile, Aury",
+    "artists": "Transparent Sound, Ed Warner, Sindicato Del Baile, Aury, Valle",
     "venue": "Cadavra",
     "url": "/events/2583513",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "Planet Mambo I Specka Club",
+    "date": "2026-12-11T00:00:00.000",
+    "start_time": "2026-12-11T23:59:00.000",
+    "end_time": "2026-12-12T06:00:00.000",
+    "artists": "GLOB4D, Aro Rey, Love Moreno",
+    "venue": "Specka",
+    "url": "/events/2582912",
     "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "Decibel · Daya Dadlani & Alex Sosa x Mumbai Records presentan GOD MONEY SEX",
+    "date": "2026-12-11T00:00:00.000",
+    "start_time": "2026-12-11T23:59:00.000",
+    "end_time": "2026-12-12T06:00:00.000",
+    "artists": "Daya Dadlani, Alex Sosa",
+    "venue": "berlinClub",
+    "url": "/events/2590020",
+    "attending": "0",
     "image": ""
   },
   {
@@ -2163,18 +1734,7 @@
     "artists": "GNMR, oma totem, Dj Dune, Gala (ES), Varo (ES)",
     "venue": "Lasociaciøn",
     "url": "/events/2583652",
-    "attending": "19",
-    "image": ""
-  },
-  {
-    "name": "FONDOS DE MARTE",
-    "date": "2026-12-11T00:00:00.000",
-    "start_time": "2026-12-11T19:00:00.000",
-    "end_time": "2026-12-12T23:00:00.000",
-    "artists": "Josephine",
-    "venue": "Holgura",
-    "url": "/events/2581391",
-    "attending": "1",
+    "attending": "39",
     "image": ""
   },
   {
@@ -2185,7 +1745,29 @@
     "artists": "Huamaniser, Groovemami, Rozzer",
     "venue": "TBA - LFO.exp",
     "url": "/events/2585685",
-    "attending": "1",
+    "attending": "9",
+    "image": ""
+  },
+  {
+    "name": "Soberbius Showcase 11.12",
+    "date": "2026-12-11T00:00:00.000",
+    "start_time": "2026-12-11T23:59:00.000",
+    "end_time": "2026-12-12T10:00:00.000",
+    "artists": "Mario Mendoza",
+    "venue": "X Private Club",
+    "url": "/events/2586611",
+    "attending": "5",
+    "image": ""
+  },
+  {
+    "name": "FONDOS DE MARTE",
+    "date": "2026-12-11T00:00:00.000",
+    "start_time": "2026-12-11T19:00:00.000",
+    "end_time": "2026-12-12T23:00:00.000",
+    "artists": "Josephine",
+    "venue": "Holgura",
+    "url": "/events/2581391",
+    "attending": "2",
     "image": ""
   },
   {
@@ -2196,7 +1778,7 @@
     "artists": "Satori",
     "venue": "Lula Club",
     "url": "/events/2527429",
-    "attending": "97",
+    "attending": "121",
     "image": ""
   },
   {
@@ -2207,7 +1789,7 @@
     "artists": "Philippa Pacho, Stef Mendesidis, Shadow Hrym (ES)",
     "venue": "The Bassement",
     "url": "/events/2571851",
-    "attending": "89",
+    "attending": "109",
     "image": ""
   },
   {
@@ -2218,7 +1800,7 @@
     "artists": "",
     "venue": "LAB theCLUB",
     "url": "/events/2567451",
-    "attending": "16",
+    "attending": "17",
     "image": ""
   },
   {
@@ -2229,7 +1811,7 @@
     "artists": "Kyle Hall, Nacho Marco",
     "venue": "Sala Villanos",
     "url": "/events/2483910",
-    "attending": "12",
+    "attending": "17",
     "image": ""
   },
   {
@@ -2251,7 +1833,7 @@
     "artists": "Sam Alfred, The Trip, Gerardo Niva, doccudder",
     "venue": "Mondo",
     "url": "/events/2583662",
-    "attending": "4",
+    "attending": "10",
     "image": ""
   },
   {
@@ -2262,7 +1844,7 @@
     "artists": "",
     "venue": "High Club Room",
     "url": "/events/2575232",
-    "attending": "0",
+    "attending": "4",
     "image": ""
   },
   {
@@ -2273,7 +1855,7 @@
     "artists": "YVER",
     "venue": "EL SÓTANO",
     "url": "/events/2584661",
-    "attending": "0",
+    "attending": "2",
     "image": ""
   },
   {
@@ -2284,7 +1866,7 @@
     "artists": "CVRLXS CA, Kike Pravda",
     "venue": "TBA - ENTITY poderes by Void Acostics",
     "url": "/events/2555695",
-    "attending": "50",
+    "attending": "56",
     "image": ""
   },
   {
@@ -2295,7 +1877,18 @@
     "artists": "Trasto, G4G0, Pyramidal Decode, Xpansul, SERNA, Gabriel D'or & Bordoy",
     "venue": "Lasociaciøn",
     "url": "/events/2569467",
-    "attending": "13",
+    "attending": "20",
+    "image": ""
+  },
+  {
+    "name": "Cierre de Temporada",
+    "date": "2026-12-12T00:00:00.000",
+    "start_time": "2026-12-12T23:59:00.000",
+    "end_time": "2026-12-13T10:00:00.000",
+    "artists": "Anthony Linell, JALA, Anxiety_Dj, Size_",
+    "venue": "TBA - SALA MUV",
+    "url": "/events/2581571",
+    "attending": "9",
     "image": ""
   },
   {
@@ -2303,21 +1896,32 @@
     "date": "2026-12-12T00:00:00.000",
     "start_time": "2026-12-12T18:00:00.000",
     "end_time": "2026-12-13T06:00:00.000",
-    "artists": "Stacey Pullen, Joey Daniel",
+    "artists": "Stacey Pullen, Joey Daniel, Ian Ludvig",
     "venue": "Sala Groove",
     "url": "/events/2571557",
     "attending": "7",
     "image": ""
   },
   {
-    "name": "Cierre Temporada",
+    "name": "4º Aniversario Squalo Club: Alex Ohmios, Gema Laz B2B Giorgio Toalliter",
     "date": "2026-12-12T00:00:00.000",
     "start_time": "2026-12-12T23:59:00.000",
-    "end_time": "2026-12-13T10:00:00.000",
-    "artists": "Anthony Linell, JALA, Anxiety_Dj, Size_",
-    "venue": "TBA - SALA MUV",
-    "url": "/events/2581571",
-    "attending": "6",
+    "end_time": "2026-12-13T06:00:00.000",
+    "artists": "Fer Xplosion",
+    "venue": "Sala Siroco",
+    "url": "/events/2590110",
+    "attending": "7",
+    "image": ""
+  },
+  {
+    "name": "La Jaula - Synth Jam",
+    "date": "2026-12-12T00:00:00.000",
+    "start_time": "2026-12-12T18:00:00.000",
+    "end_time": "2026-12-12T22:00:00.000",
+    "artists": "xacome",
+    "venue": "Rastro Live Studio",
+    "url": "/events/2587403",
+    "attending": "3",
     "image": ""
   },
   {
@@ -2328,7 +1932,7 @@
     "artists": "Josephine",
     "venue": "Holgura",
     "url": "/events/2581391",
-    "attending": "1",
+    "attending": "2",
     "image": ""
   },
   {
@@ -2336,10 +1940,10 @@
     "date": "2026-12-13T00:00:00.000",
     "start_time": "2026-12-13T17:00:00.000",
     "end_time": "2026-12-14T02:00:00.000",
-    "artists": "Hector Couto, Lee Foss, Rendher, Richy Ahmed, Martin Balladares, DLOU",
+    "artists": "Hector Couto, Lee Foss, Rendher, Richy Ahmed, Martin Balladares, DLOU, Giannattasio",
     "venue": "Florida Park",
     "url": "/events/2579128",
-    "attending": "82",
+    "attending": "127",
     "image": ""
   },
   {
@@ -2362,6 +1966,402 @@
     "venue": "EL SÓTANO",
     "url": "/events/2577028",
     "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "Elements Cave: Marcelo Demarco + POZAS + Trenzark",
+    "date": "2026-12-16T00:00:00.000",
+    "start_time": "2026-12-16T23:59:00.000",
+    "end_time": "2026-12-17T05:00:00.000",
+    "artists": "Marcelo Demarco, Trenzark",
+    "venue": "Sala El Sol",
+    "url": "/events/2590402",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "Rareș - Sala UNI, Madrid",
+    "date": "2026-12-17T00:00:00.000",
+    "start_time": "2026-12-17T20:00:00.000",
+    "end_time": "2026-12-17T21:00:00.000",
+    "artists": "",
+    "venue": "Sala UNI Madrid",
+    "url": "/events/2577134",
+    "attending": "138",
+    "image": ""
+  },
+  {
+    "name": "Symbole Residents Night: exuvia B2B NDSTPS B2B Yeiks ALL NIGHT LONG",
+    "date": "2026-12-17T00:00:00.000",
+    "start_time": "2026-12-17T23:59:00.000",
+    "end_time": "2026-12-18T05:30:00.000",
+    "artists": "exuvia, NDSTPS, Yeiks",
+    "venue": "EL SÓTANO",
+    "url": "/events/2579024",
+    "attending": "69",
+    "image": ""
+  },
+  {
+    "name": "DJ Stingray 313 at ANFANG",
+    "date": "2026-12-17T00:00:00.000",
+    "start_time": "2026-12-17T23:59:00.000",
+    "end_time": "2026-12-18T05:30:00.000",
+    "artists": "DJ Stingray 313",
+    "venue": "Cadavra",
+    "url": "/events/2577045",
+    "attending": "19",
+    "image": ""
+  },
+  {
+    "name": "THURSDAY NIGHT",
+    "date": "2026-12-17T00:00:00.000",
+    "start_time": "2026-12-17T23:59:00.000",
+    "end_time": "2026-12-18T06:00:00.000",
+    "artists": "",
+    "venue": "Lula Club",
+    "url": "/events/2545109",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "NewTone B2B Freddi / Gerardo Niva / doccudder",
+    "date": "2026-12-17T00:00:00.000",
+    "start_time": "2026-12-17T23:59:00.000",
+    "end_time": "2026-12-18T05:30:00.000",
+    "artists": "NewTone, Freddi, Gerardo Niva, doccudder",
+    "venue": "Mondo",
+    "url": "/events/2583667",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "Antidoto Club: Miro",
+    "date": "2026-12-17T00:00:00.000",
+    "start_time": "2026-12-17T23:59:00.000",
+    "end_time": "2026-12-18T05:30:00.000",
+    "artists": "MIRO (DE), Maxvll, Diego Armando",
+    "venue": "Club Magno",
+    "url": "/events/2527192",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "Röyksopp",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "Royksopp",
+    "venue": "Lula Club",
+    "url": "/events/2543603",
+    "attending": "430",
+    "image": ""
+  },
+  {
+    "name": "Horse Meat Disco + Onelia",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:00:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "Acid Hero, Horse Meat Disco, Onelia",
+    "venue": "Sala Villanos",
+    "url": "/events/2483906",
+    "attending": "133",
+    "image": ""
+  },
+  {
+    "name": "CHRØMA: STELLA BOSSI",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "STELLA BOSSI, Costa (2)",
+    "venue": "Sala ART",
+    "url": "/events/2565406",
+    "attending": "121",
+    "image": ""
+  },
+  {
+    "name": "Angela Grief  Anika Kunst  Dzeko b2b Baldman  KATIA  Marcos F  Xorpel- ÉNFASIS",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T12:00:00.000",
+    "artists": "tekka (2), Anika Kunst, Dzeko, Baldman, KATIA, Xorpel",
+    "venue": "TBA",
+    "url": "/events/2589073",
+    "attending": "21",
+    "image": ""
+  },
+  {
+    "name": "ECLIPSE",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "",
+    "venue": "Hangar48 Club",
+    "url": "/events/2571503",
+    "attending": "20",
+    "image": ""
+  },
+  {
+    "name": "bloom with Bambi",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "Bambi (FR), zizi k, Gala (ES), Daldomi, Blue Terrain",
+    "venue": "Cadavra",
+    "url": "/events/2502723",
+    "attending": "16",
+    "image": ""
+  },
+  {
+    "name": "Incunables ùltima del 2026 I Specka Club",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:00:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "",
+    "venue": "Specka",
+    "url": "/events/2572713",
+    "attending": "8",
+    "image": ""
+  },
+  {
+    "name": "MYST: Laura Real (Ibz), José Infiesta (Station Zero), Adán Dani, Álvaro Valero, Maria Caponne",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "Maria Caponne",
+    "venue": "EL SÓTANO",
+    "url": "/events/2575879",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "Baila Ritmo W/ Tom Nolan & Diego Terán",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "Diego Teran, Toledo",
+    "venue": "Goya Social Club",
+    "url": "/events/2589201",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "Nick Varon - Progressive -  JODITA x Deeper's",
+    "date": "2026-12-18T00:00:00.000",
+    "start_time": "2026-12-18T23:59:00.000",
+    "end_time": "2026-12-19T06:00:00.000",
+    "artists": "Nick Varon",
+    "venue": "Sala UNI Madrid",
+    "url": "/events/2591269",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "Roman Flügel I Halley Club",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Roman Flügel, Alvaro Cabana",
+    "venue": "Specka",
+    "url": "/events/2573877",
+    "attending": "53",
+    "image": ""
+  },
+  {
+    "name": "M40 RECORDS with Stefano Andriezzi & Victor Reyes",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Stefano Andriezzi, Victor Reyes, Pillen",
+    "venue": "Cadavra",
+    "url": "/events/2557813",
+    "attending": "21",
+    "image": ""
+  },
+  {
+    "name": "33 Aniversario FRIENDS CLUB",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T17:00:00.000",
+    "end_time": "2026-12-19T23:59:00.000",
+    "artists": "",
+    "venue": "LAB theCLUB",
+    "url": "/events/2567485",
+    "attending": "18",
+    "image": ""
+  },
+  {
+    "name": "BSMT LIVE pres. Nic Fanciulli All Night Long",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:00:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Nic Fanciulli",
+    "venue": "The Bassement",
+    "url": "/events/2579829",
+    "attending": "18",
+    "image": ""
+  },
+  {
+    "name": "SANPAPA CLUB at Especial Navidad",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "",
+    "venue": "LAB theCLUB",
+    "url": "/events/2520639",
+    "attending": "15",
+    "image": ""
+  },
+  {
+    "name": "Tortilla",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T18:30:00.000",
+    "end_time": "2026-12-19T23:59:00.000",
+    "artists": "",
+    "venue": "High Club Room",
+    "url": "/events/2575233",
+    "attending": "7",
+    "image": ""
+  },
+  {
+    "name": "Pablo Bozzi / Gerardo Niva / TBC",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Pablo Bozzi, Gerardo Niva",
+    "venue": "Mondo",
+    "url": "/events/2583671",
+    "attending": "5",
+    "image": ""
+  },
+  {
+    "name": "TECHNODROME: Aida Blanco, JAIROSKUN, Same",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Aida Blanco, JAIROSKUN",
+    "venue": "EL SÓTANO",
+    "url": "/events/2582679",
+    "attending": "3",
+    "image": ""
+  },
+  {
+    "name": "MELODICA",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Javi Garza, Starni",
+    "venue": "Hangar48 Club",
+    "url": "/events/2589584",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "SATURDAY NIGHT",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "",
+    "venue": "Lula Club",
+    "url": "/events/2554487",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "La Farra x Kambalache",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Le Nomad, Guidomik, Marf",
+    "venue": "Goya Social Club",
+    "url": "/events/2588219",
+    "attending": "17",
+    "image": ""
+  },
+  {
+    "name": "Masters Of Hardcore 2026 en Fabrik",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T18:00:00.000",
+    "end_time": "2026-12-20T06:00:00.000",
+    "artists": "Akira, Day-Mar, DRS, Evil Activities, Kili (3), Korsakoff, Ophidian, Predator, SyCo, Unproven",
+    "venue": "Fabrik",
+    "url": "/events/2537483",
+    "attending": "10",
+    "image": ""
+  },
+  {
+    "name": "LOS40 DANCE 6º aniversario with Jonas Blue",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T17:00:00.000",
+    "end_time": "2026-12-20T01:00:00.000",
+    "artists": "Jonas Blue, Juanjo Martin",
+    "venue": "Las Ventas",
+    "url": "/events/2466527",
+    "attending": "3",
+    "image": ""
+  },
+  {
+    "name": "Barro Showcase // Especial Nöle 20 años",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T16:00:00.000",
+    "artists": "Nöle, Ricardo Morales, Amperia",
+    "venue": "Lasociaciøn",
+    "url": "/events/2581915",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "HOT SPOT 001 - WIERGO + VIVECK B2B GUINCHUU + CAPITÁN PUMPUM + NNCHLNT",
+    "date": "2026-12-19T00:00:00.000",
+    "start_time": "2026-12-19T23:59:00.000",
+    "end_time": "2026-12-20T08:00:00.000",
+    "artists": "WIERGO",
+    "venue": "Laboratorio Octogon",
+    "url": "/events/2589684",
+    "attending": "1",
+    "image": ""
+  },
+  {
+    "name": "BOSSA: Grau, Héctor Pericet, Julio Machicado",
+    "date": "2026-12-20T00:00:00.000",
+    "start_time": "2026-12-20T18:00:00.000",
+    "end_time": "2026-12-21T23:59:00.000",
+    "artists": "Grau, Héctor Pericet, Julio Machicado",
+    "venue": "EL SÓTANO",
+    "url": "/events/2577594",
+    "attending": "2",
+    "image": ""
+  },
+  {
+    "name": "RIOT X HARDCORESPAIN: DARK BAYRON, MARTEENS, Arok Shiva",
+    "date": "2026-12-20T00:00:00.000",
+    "start_time": "2026-12-20T23:59:00.000",
+    "end_time": "2026-12-21T05:30:00.000",
+    "artists": "Arok Shiva",
+    "venue": "EL SÓTANO",
+    "url": "/events/2581341",
+    "attending": "0",
+    "image": ""
+  },
+  {
+    "name": "Aniversario Abyss Techno Club",
+    "date": "2026-12-20T00:00:00.000",
+    "start_time": "2026-12-20T23:00:00.000",
+    "end_time": "2026-12-21T05:00:00.000",
+    "artists": "G4G0, ADRI.G, Cynth",
+    "venue": "Sala Siroco",
+    "url": "/events/2558651",
+    "attending": "6",
+    "image": ""
+  },
+  {
+    "name": "BOSSA: Grau, Héctor Pericet, Julio Machicado",
+    "date": "2026-12-20T00:00:00.000",
+    "start_time": "2026-12-20T18:00:00.000",
+    "end_time": "2026-12-21T23:59:00.000",
+    "artists": "Grau, Héctor Pericet, Julio Machicado",
+    "venue": "EL SÓTANO",
+    "url": "/events/2577594",
+    "attending": "2",
     "image": ""
   }
 ]
